@@ -74,7 +74,7 @@ To keep the engine running smoothly, Jack must follow these rules:
 * **Matching tolerances.** Pool matches use the client's coupon range widened by 0.5 and CMO matches by 1.0, so near misses are surfaced for Sales. Status labels show the exact fit.
 * **Legacy queries.** `qry_CalculatedInquiries.sql` and `OLD_qry_FinalPricing.sql` are earlier prototypes kept for reference. The daily blast uses `qry_InventoryMatcher`, `qry_CMOMatcher` and `qry_DailyBlast_Master`.
 * **CMO prices are static.** CMO prices are entered or imported, not derived.
-* **Data.** The bundled database contains sample data only. Do not commit live inventory, client names or pricing.
+* **Data.** Do not commit live inventory, client names or pricing. Check the bundled `matching_engine.accdb` before sharing the repository.
 
 ---
 
